@@ -1,0 +1,40 @@
+nav#bar {
+    background-color: black;
+    height: 70px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    vertical-align: middle;
+}
+
+nav#bar a {
+    color: rgb(109, 253, 109);
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    vertical-align: middle;
+}
+
+nav#bar a:hover {
+    color: darkkhaki;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    vertical-align: middle;
+}
+
+h1#perio {
+        text-align: center;
+}
+
+table#tbl {
+    width: 800px;
+}
+
+td#first {
+    column-span: 16;
+}
+
+td {
+    color: aliceblue;
+}
